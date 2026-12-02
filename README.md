@@ -212,3 +212,4 @@ Construisez vos pipelines image, vidéo et audio en reliant des nœuds : checkpo
 > Si Windows affiche « Windows a protégé votre PC » : **Informations complémentaires → Exécuter quand même**.
 
 [⬆️ English](#top) · [Deutsch](#deutsch)
+ 
